@@ -32,7 +32,7 @@ The main configuration variables are:
 | `dataset` | Real-world dataset: `"beijing"` (Beijing PM2.5), `"sp500"` (S&P 500), `"bike"` (Bike Sharing), `"california"` (California Housing), `"atnt_dl"` / `"atnt_ul"` (AT&T Downlink / Uplink). |
 | `d`, `p`, `n` | Feature dimension $d$, number of candidate experiments per stage $p$, and number of samples collected per stage $n$. |
 | `rho_all`, `sigmaw_all`, `sigma_all` | Lists of values for the drift parameter $\rho$, the drift noise $\sigma_{w}$, and the measurement noise $\sigma$; every combination is run. |
-| `covconstant` | Scale $c$ of the prior covariance $\boldsymbol{\Sigma}_0 = c\,\mathbf{I}$. |
+| `covconstant` | Scale $c$ of the prior covariance $\boldsymbol{\Sigma}_0 = c \mathbf{I}$. |
 | `stages` | Number of stages $T$. |
 | `num_experiments` | Number of independent runs (random seeds). |
 | `random_pool` | If `True`, a new candidate set $\mathcal{X}_k$ is drawn at every stage. |
@@ -72,3 +72,15 @@ To submit the experiments as SLURM jobs:
 ### Outputs
 
 Results are saved under `results/<system>/<data_type>/<model_name>/`, and the logs of each run under `logs/<system>/<data_type>/<model_name>/`.
+
+## Citation
+
+```bibtex
+@inproceedings{yildiz2026markovian,
+  title={Markovian Experimental Design under Concept Drift},
+  author={Y{\i}ld{\i}z, Ayberk Yark{\i}n and Su, Lili and Joe-Wong, Carlee and Yeh, Edmund and Ioannidis, Stratis},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={39},
+  year={2026}
+}
+```

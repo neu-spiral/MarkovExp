@@ -79,8 +79,8 @@ Results are saved under `results/<system>/<data_type>/<model_name>/`, and the lo
 @inproceedings{yildiz2026markovian,
   title={Markovian Experimental Design under Concept Drift},
   author={Y{\i}ld{\i}z, Ayberk Yark{\i}n and Su, Lili and Joe-Wong, Carlee and Yeh, Edmund and Ioannidis, Stratis},
-  booktitle={Advances in Neural Information Processing Systems},
-  volume={39},
-  year={2026}
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+  year={2026},
+  url={https://openreview.net/forum?id=4acu0z3RVl}
 }
 ```
